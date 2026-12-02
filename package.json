@@ -1,0 +1,8 @@
+{
+  "name": "vvj-doc",
+  "private": true,
+  "description": "Developer documentation for VerveineJ (Docsify, Markdown only)",
+  "scripts": {
+    "start": "npx --yes docsify-cli@4 serve . --port 3000"
+  }
+}
